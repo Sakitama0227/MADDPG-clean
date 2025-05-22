@@ -2,8 +2,8 @@ import os
 import numpy as np
 import torch
 import matplotlib.pyplot as plt
-from environment.env import make_env
-#from maddpg.MADDPG import MADDPG
+from environment.env_v1 import make_env
+from maddpg.MADDPG import MADDPG
 import random
 
 def evaluate(env_id, maddpg, n_episode=10, episode_length=25):
