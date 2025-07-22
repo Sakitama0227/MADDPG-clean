@@ -72,6 +72,7 @@ if __name__ == "__main__":
     gamma = 0.95
     tau = 0.01
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+    print("The device is: ", device)
 
     # 创建结果目录
     result_dir = "./.results"
